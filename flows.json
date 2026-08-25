@@ -1,0 +1,783 @@
+[
+    {
+        "id": "52e5091fbd822d96",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "efd835bec099b2ba",
+        "type": "group",
+        "z": "52e5091fbd822d96",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#767676"
+        },
+        "nodes": [
+            "efd6fc2d4a48d597",
+            "c5a4d0c7285fc4e0",
+            "1ccb933ac02d8609",
+            "aab7155343ad31c1",
+            "f5b805eaff16afed",
+            "cb7043f0737cff33",
+            "327d497c83c88e0a"
+        ],
+        "x": 854,
+        "y": 19,
+        "w": 232,
+        "h": 282
+    },
+    {
+        "id": "e7a92a64cde958d0",
+        "type": "group",
+        "z": "52e5091fbd822d96",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#767676"
+        },
+        "nodes": [
+            "dbbb4514ccb1428c",
+            "5f40cdc30cf4e4c3",
+            "92faf66983b8a1c5",
+            "2e04e955db58d281",
+            "3d557fcbcc489997"
+        ],
+        "x": 14,
+        "y": 19,
+        "w": 812,
+        "h": 562
+    },
+    {
+        "id": "3efd8544592232fc",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#dc0000",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#dc0000",
+                    "edited": true
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#dc0000",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#ff2929",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#dc0000",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "1b2c29d4572f1abe",
+        "type": "ui_tab",
+        "name": "Estatísticas",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "8e13493fb6892969",
+        "type": "ui_group",
+        "name": "Estátisticas",
+        "tab": "1b2c29d4572f1abe",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "aa96c931c3d6b4ee",
+        "type": "ui_tab",
+        "name": "Banco de Dados",
+        "icon": "dashboard",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "c87d9ce25bff9308",
+        "type": "ui_group",
+        "name": "Banco de Dados",
+        "tab": "aa96c931c3d6b4ee",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "93109f033486cd82",
+        "type": "ui_tab",
+        "name": "Login",
+        "icon": "dashboard",
+        "order": 3,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "c56c453dd24cdf81",
+        "type": "ui_group",
+        "name": "Login",
+        "tab": "93109f033486cd82",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "4de5632503f28440",
+        "type": "tls-config",
+        "name": "",
+        "certType": "files",
+        "cert": "",
+        "key": "",
+        "p12": "",
+        "p12name": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "servername": "0c3f6fe1479f463eb838c4778f84f539.s1.eu.hivemq.cloud:8883",
+        "verifyservercert": true,
+        "alpnprotocol": "",
+        "certEnv": "",
+        "keyEnv": "",
+        "caEnv": ""
+    },
+    {
+        "id": "aef0c052b4d03088",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "0c3f6fe1479f463eb838c4778f84f539.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "4de5632503f28440",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "d856d2fe750bbcd9",
+        "type": "mqtt-broker",
+        "name": "sa",
+        "broker": "0c3f6fe1479f463eb838c4778f84f539.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "bacc7e289f8e1c93",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "bacc7e289f8e1c93",
+        "type": "tls-config",
+        "name": "",
+        "certType": "files",
+        "cert": "",
+        "key": "",
+        "p12": "",
+        "p12name": "",
+        "ca": "",
+        "certname": "",
+        "keyname": "",
+        "caname": "",
+        "servername": "0c3f6fe1479f463eb838c4778f84f539.s1.eu.hivemq.cloud",
+        "verifyservercert": true,
+        "alpnprotocol": "",
+        "certEnv": "",
+        "keyEnv": "",
+        "caEnv": ""
+    },
+    {
+        "id": "527ffc86e64e6f8e",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "191.101.234.84",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "3",
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "efd6fc2d4a48d597",
+        "type": "comment",
+        "z": "52e5091fbd822d96",
+        "g": "efd835bec099b2ba",
+        "name": "gb",
+        "info": "",
+        "x": 930,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "dbbb4514ccb1428c",
+        "type": "comment",
+        "z": "52e5091fbd822d96",
+        "g": "e7a92a64cde958d0",
+        "name": "Dash",
+        "info": "",
+        "x": 90,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "5f40cdc30cf4e4c3",
+        "type": "debug",
+        "z": "52e5091fbd822d96",
+        "g": "e7a92a64cde958d0",
+        "name": "debug 2",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 720,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "c5a4d0c7285fc4e0",
+        "type": "inject",
+        "z": "52e5091fbd822d96",
+        "g": "efd835bec099b2ba",
+        "name": "ins",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 950,
+        "y": 120,
+        "wires": [
+            [
+                "1ccb933ac02d8609",
+                "cb7043f0737cff33"
+            ]
+        ]
+    },
+    {
+        "id": "1ccb933ac02d8609",
+        "type": "link out",
+        "z": "52e5091fbd822d96",
+        "g": "efd835bec099b2ba",
+        "name": "link out 1",
+        "mode": "link",
+        "links": [],
+        "x": 1045,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "aab7155343ad31c1",
+        "type": "inject",
+        "z": "52e5091fbd822d96",
+        "g": "efd835bec099b2ba",
+        "name": "aut",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 950,
+        "y": 160,
+        "wires": [
+            [
+                "f5b805eaff16afed"
+            ]
+        ]
+    },
+    {
+        "id": "f5b805eaff16afed",
+        "type": "link out",
+        "z": "52e5091fbd822d96",
+        "g": "efd835bec099b2ba",
+        "name": "link out 2",
+        "mode": "link",
+        "links": [
+            "92faf66983b8a1c5"
+        ],
+        "x": 1045,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "cb7043f0737cff33",
+        "type": "function",
+        "z": "52e5091fbd822d96",
+        "g": "efd835bec099b2ba",
+        "name": "function 1",
+        "func": "global.set(\"global\", {});\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 940,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "92faf66983b8a1c5",
+        "type": "link in",
+        "z": "52e5091fbd822d96",
+        "g": "e7a92a64cde958d0",
+        "name": "link in 1",
+        "links": [
+            "f5b805eaff16afed"
+        ],
+        "x": 65,
+        "y": 140,
+        "wires": [
+            [
+                "2e04e955db58d281"
+            ]
+        ]
+    },
+    {
+        "id": "2e04e955db58d281",
+        "type": "function",
+        "z": "52e5091fbd822d96",
+        "g": "e7a92a64cde958d0",
+        "name": "function 2",
+        "func": "let temp = Math.round(Math.random() * 40)\nlet bar = Math.round(Math.random() * 6) + 1\nlet vazao = Math.round(Math.random() * 90) + 10\n\nmsg.payload = {\n    \"Temperatura (°C)\" : temp,\n    \"Pressão (Bar)\": bar,\n    \"Vazão de operação\" : vazao\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 160,
+        "y": 140,
+        "wires": [
+            [
+                "5f40cdc30cf4e4c3"
+            ]
+        ]
+    },
+    {
+        "id": "3d557fcbcc489997",
+        "type": "ui_chart",
+        "z": "52e5091fbd822d96",
+        "g": "e7a92a64cde958d0",
+        "name": "",
+        "group": "8e13493fb6892969",
+        "order": 0,
+        "width": "6",
+        "height": "4",
+        "label": "Pressão do Sistema",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 640,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "327d497c83c88e0a",
+        "type": "ui_template",
+        "z": "52e5091fbd822d96",
+        "g": "efd835bec099b2ba",
+        "group": "",
+        "name": "",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "format": "<style>\n    ng-md-icon {\n    margin: auto;\n    background-repeat: no-repeat no-repeat;\n    display: inline-block;\n    vertical-align: middle;\n    fill: currentColor;\n    height: 24px;\n    width: 24px;\n    display: none;\n    }\n    .md-toolbar-tools h1, .md-toolbar-tools h2, .md-toolbar-tools h3 {\n    font-size: inherit;\n    font-weight: inherit;\n    margin: inherit;\n    background-image:url(https://upload.wikimedia.org/wikipedia/commons/8/8c/SENAI_S%C3%A3o_Paulo_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original);\n    color: transparent;\n    width: 175px;\n    height: 52px;\n    background-position: center;\n    background-size: 100%;\n    }\n    body.nr-dashboard-theme md-content {\n    background: transparent;\n    height: 100%;\n    color: #ff2929;\n    background-image: url(https://tvjaguari.com.br/wp-content/uploads/2021/06/senai_facebook.png);\n    background-position: center;\n    background-size: cover;\n    }\n    .nr-dashboard-theme ui-card-panel {\n    background-color: #ffffff;\n    border: solid black 1px;\n    border-radius: 20px;\n    overflow: hidden;\n    }\n    body.nr-dashboard-theme md-toolbar {\n    background-color: #e1e1e1 !important;\n    color: #fff;\n    }\n</style>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "global",
+        "className": "",
+        "x": 940,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6120e927e10beea0",
+        "type": "ui_chart",
+        "z": "52e5091fbd822d96",
+        "name": "",
+        "group": "c87d9ce25bff9308",
+        "order": 0,
+        "width": "6",
+        "height": "4",
+        "label": "",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 510,
+        "y": 720,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8df98e705924ac1c",
+        "type": "comment",
+        "z": "52e5091fbd822d96",
+        "name": "Login",
+        "info": "",
+        "x": 110,
+        "y": 660,
+        "wires": []
+    },
+    {
+        "id": "e0cc6f5670a0c23d",
+        "type": "mqtt in",
+        "z": "52e5091fbd822d96",
+        "name": "",
+        "topic": "dados",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "d856d2fe750bbcd9",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 330,
+        "y": 820,
+        "wires": [
+            [
+                "dfeab5f50c8b7d2a"
+            ]
+        ]
+    },
+    {
+        "id": "dfeab5f50c8b7d2a",
+        "type": "debug",
+        "z": "52e5091fbd822d96",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 480,
+        "y": 820,
+        "wires": []
+    },
+    {
+        "id": "bc01f3a3c4e70b9c",
+        "type": "mqtt out",
+        "z": "52e5091fbd822d96",
+        "name": "",
+        "topic": "dados",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "d856d2fe750bbcd9",
+        "x": 630,
+        "y": 940,
+        "wires": []
+    },
+    {
+        "id": "5ec9e434d930f15e",
+        "type": "function",
+        "z": "52e5091fbd822d96",
+        "name": "function 3",
+        "func": "msg.payload = {\n    \"Ola\" : \"mundo\",\n    num: 10\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 940,
+        "wires": [
+            [
+                "bc01f3a3c4e70b9c"
+            ]
+        ]
+    },
+    {
+        "id": "83aea58c74ac3fb3",
+        "type": "inject",
+        "z": "52e5091fbd822d96",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 280,
+        "y": 940,
+        "wires": [
+            [
+                "5ec9e434d930f15e"
+            ]
+        ]
+    },
+    {
+        "id": "90647f9403ab1e2d",
+        "type": "mqtt in",
+        "z": "52e5091fbd822d96",
+        "name": "",
+        "topic": "ol",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "527ffc86e64e6f8e",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 310,
+        "y": 1280,
+        "wires": [
+            []
+        ]
+    }
+]
